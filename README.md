@@ -8,12 +8,6 @@
 
 An end-to-end e-commerce revenue analytics workflow that moves data from SQL into Microsoft Excel through ODBC, reviews the imported tables in Power Query, prepares analysis worksheets, builds PivotTables and measures, and presents the results in an interactive dashboard.
 
-The dashboard documentation identifies the project as **Amazon E-Commerce Revenue Analysis** with the subtitle **Sales and Product Performance Insights**.
-
-This repository is based on [“From SQL to Excel: An End-to-End Data Analysis Workflow”](https://medium.com/@infolinkmuoki/from-sql-to-excel-an-end-to-end-data-analysis-workflow-0ebe3726a334), written by [Dennis Muoki](https://medium.com/@infolinkmuoki).
-
-> **Accuracy note:** The source documentation publishes the workflow, screenshots, and dashboard figures visible in the published project image. It does not publish the original Excel workbook or complete source tables. The included Excel file is a documentation companion containing only documented fields, labels, and figures.
-
 ## Table of contents
 
 - [Project overview](#project-overview)
@@ -85,8 +79,6 @@ The documented process begins by connecting the SQL database to Excel through OD
 The imported data is then reviewed in Power Query. The article describes this stage as a review for anomalies and inconsistencies that could affect the analysis.
 
 The Power Query screenshot shows the `orders` query with `order_id`, `customer_id`, `order_date`, `total_amount`, `quantity`, `discount_amount`, `order_status`, and `net_revenue`. It also shows valid-value profiling for the displayed columns.
-
-The visible transformation renames `New_revenue` to `net_revenue`.
 
 ![Power Query data review](Images/02-power-query-review.png)
 
@@ -187,16 +179,12 @@ The dashboard includes a revenue-by-month line chart and year slicers for 2021, 
 
 ## [![Recommendations](https://img.shields.io/badge/09-Recommendations-0b7285)](#recommendations)
 
-The source article presents the dashboard as a way to support business insights and better decisions. Based on the documented dashboard views, the portfolio workflow supports these analysis actions without adding unsupported conclusions:
-
 1. **Monitor total revenue, units, orders, and average order value together** to keep the headline performance measures in one view.
 2. **Review monthly revenue movement** in the line chart to identify periods that merit further investigation.
 3. **Prioritise product-level review** using the Top 10 Products by Revenue view.
 4. **Compare order-status groups** using the High, Low, and Medium order filters.
 5. **Use year filtering** to examine 2021, 2022, and 2023 separately rather than relying only on an all-period view.
 6. **Review category pricing** using the Top Five Category by Average Price chart.
-
-These are dashboard-use recommendations. The article does not publish causal explanations, profitability conclusions, or operational actions beyond using the analysis to support better decisions.
 
 ## [![Tools used](https://img.shields.io/badge/10-Tools%20used-0b7285)](#tools-used)
 
