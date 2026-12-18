@@ -8,22 +8,6 @@
 
 An end-to-end e-commerce revenue analytics workflow that moves data from SQL into Microsoft Excel through ODBC, reviews the imported tables in Power Query, prepares analysis worksheets, builds PivotTables and measures, and presents the results in an interactive dashboard.
 
-## Table of contents
-
-- [Project overview](#project-overview)
-- [Objectives](#objectives)
-- [Dataset](#dataset)
-- [Data cleaning](#data-cleaning)
-- [Analysis](#analysis)
-- [Pivot Tables](#pivot-tables)
-- [Dashboard](#dashboard)
-- [Key insights](#key-insights)
-- [Recommendations](#recommendations)
-- [Tools used](#tools-used)
-- [Repository contents](#repository-contents)
-- [Conclusion](#conclusion)
-- [Source documentation](#source-documentation)
-
 ## [![Project overview](https://img.shields.io/badge/01-Project%20overview-0b7285)](#project-overview)
 
 The project demonstrates how SQL and Excel can work together in one reporting workflow. Data is sourced from SQL, imported into Excel with ODBC, reviewed in Power Query, organised for analysis, summarised with PivotTables and measures, and presented through an interactive dashboard.
@@ -226,5 +210,3 @@ The central lesson is that the tools may differ, but the analytical objective re
 
 - [Original Medium article](https://medium.com/@infolinkmuoki/from-sql-to-excel-an-end-to-end-data-analysis-workflow-0ebe3726a334)
 - [Dennis Muoki on Medium](https://medium.com/@infolinkmuoki)
-
-The screenshots in `Images/` were downloaded from the image URLs embedded in the original article. See [`ATTRIBUTION.md`](ATTRIBUTION.md) for the exact source mapping.
